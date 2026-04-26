@@ -1,0 +1,29 @@
+[
+  {
+    "slug": "reliance-mobile-diagnostic-services-dallas",
+    "name": "Reliance Mobile Diagnostic Services",
+    "city": "Dallas",
+    "state": "TX",
+    "address": "",
+    "lat": 32.7767,
+    "lng": -96.797,
+    "phone": "",
+    "website": "https://www.rmdstexas.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provides mobile X-ray services through Lost Pines Mobile Imaging branch using digital DR systems. Established in 2008, top ultrasound provider in DFW area, serving assisted living facilities, physician offices, homebound patients, and nursing homes.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 15:12:14",
+    "sentiment": null
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "slug": "pdi-health-philadelphia",
+    "name": "PDI Health",
+    "city": "Philadelphia",
+    "state": "PA",
+    "address": "",
+    "lat": 39.9526,
+    "lng": -75.1652,
+    "phone": "",
+    "website": "https://pdihealth.com",
+    "email": "orders@pdihealth.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Mobile X-ray, ultrasound, and cardiac imaging (EKG) services for long-term care, home health, hospice patients, and correctional institutions in Philadelphia, PA 19104 and surrounding areas.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 15:12:34",
+    "sentiment": null
+  }
+]

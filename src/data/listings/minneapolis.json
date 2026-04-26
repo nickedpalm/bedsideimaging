@@ -1,0 +1,78 @@
+[
+  {
+    "slug": "north-star-mobile-x-ray-minneapolis",
+    "name": "North Star Mobile X-ray",
+    "city": "Minneapolis",
+    "state": "MN",
+    "address": "",
+    "lat": 44.9778,
+    "lng": -93.265,
+    "phone": "651.359.9729",
+    "website": "https://www.nsxray.com",
+    "email": "orders@nsxray.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 5.0,
+    "review_count": 3,
+    "description": "Comprehensive mobile diagnostic services including portable X-ray imaging for skilled facilities, serving Minneapolis and surrounding areas.",
+    "certifications": [],
+    "services": [
+      "portable X-ray",
+      "mobile diagnostic imaging"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 15:14:02",
+    "sentiment": {
+      "label": "positive",
+      "score": 1.0,
+      "keywords": [
+        "portable X-ray",
+        "mobile diagnostic imaging"
+      ],
+      "highlights": [
+        {
+          "text": "\u2605\u2605\u2605\u2605\u2605",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Comprehensive mobile diagnostic services including portable X-ray imaging for skilled facilities, serving Minneapolis and surrounding areas."
+    }
+  },
+  {
+    "slug": "pdi-health-minneapolis",
+    "name": "PDI Health",
+    "city": "Minneapolis",
+    "state": "MN",
+    "address": "",
+    "lat": 44.9778,
+    "lng": -93.265,
+    "phone": "800-749-9729",
+    "website": "https://pdihealth.com/locations/mobile-xray-minneapolis/",
+    "email": "orders@pdihealth.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provides mobile X-ray, ultrasound, and cardiac imaging services to healthcare providers, care facilities, and home-based patients in North Minneapolis and 55430 ZIP code area.",
+    "certifications": [],
+    "services": [
+      "mobile X-ray",
+      "ultrasound",
+      "EKG testing",
+      "digital X-rays"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 15:14:02",
+    "sentiment": null
+  }
+]

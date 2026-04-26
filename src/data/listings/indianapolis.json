@@ -1,0 +1,152 @@
+[
+  {
+    "slug": "indiana-mobile-radiology-indianapolis",
+    "name": "Indiana Mobile Radiology",
+    "city": "Indianapolis",
+    "state": "IN",
+    "address": "3905 Vincennes Road, Indianapolis, IN",
+    "lat": 39.7684,
+    "lng": -86.1581,
+    "phone": "2545352419",
+    "website": "https://www.indianamobileradiology.com",
+    "email": "18d2f96d279149989b95faf0a4b41882@sentry-next.wixpress.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Mobile imaging services including digital X-rays, mobile EKG, and mobile ultrasound for bedside imaging",
+    "certifications": [],
+    "services": [
+      "Mobile X-Ray",
+      "Mobile EKG",
+      "Mobile Ultrasound"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 15:14:11",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.95,
+      "keywords": [
+        "professional",
+        "exceptional",
+        "expertise",
+        "caring",
+        "top-notch"
+      ],
+      "highlights": [
+        {
+          "text": "exceptional service. I am grateful for their expertise.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "professional and caring",
+          "sentiment": "positive"
+        },
+        {
+          "text": "top-notch mobile imaging services",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Indiana Mobile Radiology has an excellent reputation with consistently positive feedback highlighting professional expertise, caring service, and high-quality mobile imaging."
+    }
+  },
+  {
+    "slug": "meridian-radiology-services-indianapolis",
+    "name": "Meridian Radiology Services",
+    "city": "Indianapolis",
+    "state": "IN",
+    "address": "",
+    "lat": 39.7684,
+    "lng": -86.1581,
+    "phone": "2545352419",
+    "website": "https://www.meridianmedicalservices.com",
+    "email": "0e6a29e4756740a8a63493e912ba2174@sentry.wixpress.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Performs over 25,000 diagnostic imaging examinations annually including X-ray, ultrasound, and echocardiography. Provides mobile diagnostic imaging to physician offices, assisted living facilities, factories, veterans and homebound patients",
+    "certifications": [],
+    "services": [
+      "Mobile X-Ray",
+      "Ultrasound",
+      "Echocardiography",
+      "MRI",
+      "CT"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 15:14:11",
+    "sentiment": null
+  },
+  {
+    "slug": "pdi-health-indianapolis",
+    "name": "PDI Health",
+    "city": "Indianapolis",
+    "state": "IN",
+    "address": "",
+    "lat": 39.7684,
+    "lng": -86.1581,
+    "phone": "",
+    "website": "https://pdihealth.com",
+    "email": "orders@pdihealth.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Fully portable mobile X-ray, ultrasound, and comprehensive mobile imaging services operating in Indiana and multiple other states",
+    "certifications": [],
+    "services": [
+      "Mobile X-Ray",
+      "Mobile Ultrasound",
+      "Mobile Imaging"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 15:14:11",
+    "sentiment": null
+  },
+  {
+    "slug": "sct-medical-clinic-indianapolis",
+    "name": "SCT Medical Clinic",
+    "city": "Indianapolis",
+    "state": "IN",
+    "address": "",
+    "lat": 39.7684,
+    "lng": -86.1581,
+    "phone": "",
+    "website": "https://www.sctmed.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Fully mobile clinic with custom mobile unit providing clinician on-site with laboratory capabilities and X-ray services",
+    "certifications": [],
+    "services": [
+      "Mobile X-Ray",
+      "Laboratory Services"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 15:14:11",
+    "sentiment": null
+  }
+]

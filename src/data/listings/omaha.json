@@ -1,0 +1,63 @@
+[
+  {
+    "slug": "biotech-x-ray-inc-omaha",
+    "name": "BioTech X-ray Inc.",
+    "city": "Omaha",
+    "state": "NE",
+    "address": "",
+    "lat": 41.2565,
+    "lng": -95.9345,
+    "phone": "1710873050",
+    "website": "https://www.biotechxray.com",
+    "email": "sales@biotechxray.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provides portable diagnostic imaging services directly to the patient's bedside across Nebraska and 11 other states, with over 170 registered technologists.",
+    "certifications": [],
+    "services": [
+      "mobile X-ray",
+      "bedside diagnostic imaging"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 15:15:11",
+    "sentiment": null
+  },
+  {
+    "slug": "mobile-health-omaha",
+    "name": "Mobile Health",
+    "city": "Omaha",
+    "state": "NE",
+    "address": "4004 North 132nd Street, Omaha, Nebraska 68164",
+    "lat": 41.2565,
+    "lng": -95.9345,
+    "phone": "",
+    "website": "https://www.mobilehealth.com/locations/nebraska/",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Offers occupational health services including TB exams and X-rays at multiple locations in Omaha, Lincoln, Bellevue, and Fremont, Nebraska.",
+    "certifications": [],
+    "services": [
+      "TB exams & X-rays",
+      "occupational health physicals",
+      "drug tests"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 15:15:11",
+    "sentiment": null
+  }
+]

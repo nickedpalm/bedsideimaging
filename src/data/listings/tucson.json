@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "rapid-ray-tucson",
+    "name": "Rapid Ray",
+    "city": "Tucson",
+    "state": "AZ",
+    "address": "7220 E Rosewood Street, Tucson, AZ 85710",
+    "lat": 32.2226,
+    "lng": -110.9747,
+    "phone": "520.881.2770",
+    "website": "https://www.rapid-ray.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Portable X-ray and diagnostic services company operating in Tucson.",
+    "certifications": [],
+    "services": [
+      "portable X-rays",
+      "diagnostic services"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 15:13:50",
+    "sentiment": null
+  }
+]

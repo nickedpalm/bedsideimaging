@@ -1,0 +1,29 @@
+[
+  {
+    "slug": "advanced-imaging-services-san-antonio",
+    "name": "Advanced Imaging Services",
+    "city": "San Antonio",
+    "state": "TX",
+    "address": "",
+    "lat": 29.4241,
+    "lng": -98.4936,
+    "phone": "1759329739",
+    "website": "https://www.aisxray.com",
+    "email": "info@aisxray.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Delivers advanced mobile X-ray services directly to locations in San Antonio and surrounding areas using state-of-the-art equipment by expert technicians, eliminating need for office visits. Offers mobile imaging services.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 15:12:14",
+    "sentiment": null
+  }
+]

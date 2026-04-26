@@ -1,0 +1,166 @@
+{
+  "name": "Bedside Imaging",
+  "brandName": "BedsideImaging",
+  "slug": "bedsideimaging",
+  "domain": "bedsideimaging.com",
+  "siteUrl": "https://bedsideimaging.com",
+  "tagline": "ARRT-credentialed mobile imaging, independently verified.",
+  "description": "The most comprehensive directory of ARRT-licensed mobile X-ray and portable imaging services in the United States, serving skilled nursing facilities, assisted living communities, and home health patients.",
+  "jobValue": "$75-200 per imaging study",
+  "industry": "medical",
+  "primaryKeyword": "mobile X-ray service",
+  "secondaryKeywords": [
+    "portable X-ray service",
+    "mobile radiology service",
+    "bedside X-ray",
+    "on-site digital X-ray",
+    "mobile ultrasound service",
+    "SNF X-ray provider"
+  ],
+  "certifications": [
+    "ARRT RT(R) (American Registry of Radiologic Technologists \u2013 Radiography)",
+    "ARRT RT(R)(CT) (ARRT \u2013 Computed Tomography)",
+    "State Radiologic Technologist License (CRT)",
+    "ACR Accreditation (American College of Radiology)",
+    "ARDMS (American Registry for Diagnostic Medical Sonography)",
+    "ASRT Professional Member (American Society of Radiologic Technologists)"
+  ],
+  "extraFields": [],
+  "cityPagePromptContext": "Mobile X-ray services bring credentialed radiologic imaging directly to patients in skilled nursing facilities, assisted living communities, hospice settings, and private homes. ARRT-licensed technologists operate portable digital X-ray equipment and transmit results electronically to radiologists for rapid interpretation. SNF administrators and home health agencies contract with mobile imaging providers to eliminate costly, risky patient transport to hospitals or outpatient imaging centers. Providers may offer X-ray, ultrasound, and EKG services, with stat turnaround options for acute clinical needs.\n",
+  "contactEmail": "contact@bedsideimaging.com",
+  "buyerPersona": "skilled nursing facilities and home health agencies",
+  "servicePhrase": "mobile imaging",
+  "primaryCredential": "ARRT",
+  "buyerSearchContext": "when establishing or replacing a mobile imaging vendor contract for a skilled nursing facility, assisted living community, or home health program",
+  "editorialAuthor": {
+    "name": "Nick Palmer",
+    "title": "Founder & Lead Researcher",
+    "bio": "Nick built this directory to help SNF administrators and home health agencies find credentialed mobile imaging providers without wading through services that lack proper ARRT licensure or ACR accreditation \u2014 compliance gaps he uncovered when researching portable imaging options for a family member in long-term care.",
+    "linkedin": "https://linkedin.com/in/nickedpalmer"
+  },
+  "stripeSponsoredLink": "",
+  "stripeCityProLink": "",
+  "stripeFeaturedMonthlyLink": "https://buy.stripe.com/00w5kC36WdK06Xi1jXa3u3I",
+  "stripeFeaturedAnnualLink": "https://buy.stripe.com/6oU00i6j849qftO8Mpa3u3J",
+  "stripeCityProMonthlyLink": "https://buy.stripe.com/6oU6oG7ncfS8epK0fTa3u3K",
+  "stripeCityProAnnualLink": "https://buy.stripe.com/dRm14m7nc5dua9u4w9a3u3L",
+  "stripeFeaturedProductId": "prod_UFN1jG9lbWXVDK",
+  "stripeCityProProductId": "prod_UFN1dmjuRBxW5H",
+  "stripeFeaturedMonthlyPriceId": "price_1TQZ5oCIgRyRDQ2PehnIeTvB",
+  "stripeFeaturedAnnualPriceId": "price_1TQZ5pCIgRyRDQ2Pa2dTQBNG",
+  "stripeCityProMonthlyPriceId": "price_1TQZ5rCIgRyRDQ2P99KaN2gS",
+  "stripeCityProAnnualPriceId": "price_1TQZ5sCIgRyRDQ2PqVACwArf",
+  "pricing": {
+    "featuredMonthlyUsd": 49,
+    "featuredAnnualUsd": 441,
+    "cityProMonthlyUsd": 149,
+    "cityProAnnualUsd": 1341
+  },
+  "listmonkListId": "60",
+  "listmonkTplMagicLink": "53",
+  "listmonkTplLeadNotify": "54",
+  "listmonkTplGuideDelivery": "55",
+  "ga4MeasurementId": "G-EP4BL9WF9K",
+  "turnstileSitekey": "",
+  "turnsiteSitekey": "",
+  "googleAnalyticsId": "G-EP4BL9WF9K",
+  "foundedYear": 2026,
+  "listings": {
+    "schema": [
+      {
+        "key": "state_licensed",
+        "type": "boolean",
+        "label": "State Radiologic Technologist License",
+        "display": "badge",
+        "facet": true,
+        "scrape_hint": "Look for state CRT license numbers, state radiologic technologist credentials, or explicit mentions of state licensure on the homepage, about page, or footer (e.g., 'Texas DSHS License #12345')."
+      },
+      {
+        "key": "years_experience",
+        "type": "number",
+        "label": "Years of Experience",
+        "display": "range",
+        "facet": false,
+        "unit": "years",
+        "scrape_hint": "Extract from 'About Us', team bios, or '15+ years serving [area]' statements; calculate from founding year if business start date is provided."
+      },
+      {
+        "key": "certifications",
+        "type": "multi_enum",
+        "label": "Professional Certifications",
+        "display": "pill_list",
+        "facet": true,
+        "enum": [
+          "ARRT RT(R)",
+          "ARRT RT(R)(CT)",
+          "ACR Accredited",
+          "ARDMS Registered",
+          "ASRT Member",
+          "State CRT Licensed"
+        ],
+        "scrape_hint": "Scan certifications section, team credentials, or logo badges for ARRT, ACR, ARDMS, or ASRT affiliations; match exact acronyms and full names."
+      },
+      {
+        "key": "snf_contracted",
+        "type": "boolean",
+        "label": "Serves Skilled Nursing Facilities",
+        "display": "badge",
+        "facet": true,
+        "scrape_hint": "Look for mentions of 'skilled nursing facility', 'SNF', 'long-term care', 'nursing home', or 'post-acute care' in service descriptions or client testimonials."
+      },
+      {
+        "key": "emr_integration",
+        "type": "boolean",
+        "label": "EMR / EHR Integration",
+        "display": "badge",
+        "facet": true,
+        "scrape_hint": "Check for mentions of 'EMR integration', 'EHR compatible', 'electronic delivery', 'PointClickCare', 'MatrixCare', or 'direct DICOM transmission' in service or technology pages."
+      },
+      {
+        "key": "turnaround_time",
+        "type": "enum",
+        "label": "Report Turnaround Time",
+        "display": "text",
+        "facet": true,
+        "enum": [
+          "Stat (1-2 Hours)",
+          "Same Day",
+          "24-48 Hours",
+          "3-5 Business Days"
+        ],
+        "scrape_hint": "Extract from service descriptions, FAQs, or 'What to Expect' sections; look for phrases like 'stat reads within 2 hours' or 'results delivered same day'."
+      },
+      {
+        "key": "service_areas",
+        "type": "multi_enum",
+        "label": "Facility Types Served",
+        "display": "pill_list",
+        "facet": true,
+        "enum": [
+          "Skilled Nursing Facilities",
+          "Assisted Living Communities",
+          "Home Health Patients",
+          "Hospice Settings",
+          "Adult Day Programs"
+        ],
+        "scrape_hint": "Parse services menu, homepage offerings, or client-type pages; match keywords like 'SNF', 'assisted living', 'home health', 'hospice', or 'long-term care facility'."
+      },
+      {
+        "key": "phone",
+        "type": "phone",
+        "label": "Phone Number",
+        "display": "text",
+        "facet": false,
+        "scrape_hint": "Extract from header, footer, contact page, or click-to-call buttons; normalize to standard format (e.g., (555) 123-4567)."
+      },
+      {
+        "key": "website",
+        "type": "url",
+        "label": "Website",
+        "display": "link",
+        "facet": false,
+        "scrape_hint": "Capture primary domain from browser address bar, homepage links, or business listings; ensure full URL with https:// protocol."
+      }
+    ]
+  }
+}

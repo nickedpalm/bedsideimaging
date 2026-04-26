@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "radiographics-inc-memphis",
+    "name": "Radiographics, Inc.",
+    "city": "Memphis",
+    "state": "TN",
+    "address": "",
+    "lat": 35.1495,
+    "lng": -90.049,
+    "phone": "1712321589",
+    "website": "https://thexraymemphis.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Mobile digital imaging using state-of-the-art portable X-ray machines for bedside service to nursing facilities and home-bound patients, available same day, 7 days a week.",
+    "certifications": [],
+    "services": [
+      "Portable X-ray",
+      "Digital imaging"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 15:13:25",
+    "sentiment": null
+  }
+]

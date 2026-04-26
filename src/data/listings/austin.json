@@ -1,0 +1,59 @@
+[
+  {
+    "slug": "principle-health-systems-austin",
+    "name": "Principle Health Systems",
+    "city": "Austin",
+    "state": "TX",
+    "address": "",
+    "lat": 30.2672,
+    "lng": -97.7431,
+    "phone": "(832) 932-5968",
+    "website": "https://principlehs.com/mobile-imaging/austin-diagnostic-x-ray-ekg-ultrasound/",
+    "email": "info@principlehs.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Offers 24/7 mobile diagnostic imaging services including X-rays, EKGs, and ultrasounds to healthcare facilities, clinics, and patient homes throughout Texas, with a focus on Austin region. Provides onsite and mobile radiology with advanced equipment.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 15:12:14",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.97,
+      "keywords": [
+        "professional",
+        "communication",
+        "responsive",
+        "customer service",
+        "partnership",
+        "above-and-beyond"
+      ],
+      "highlights": [
+        {
+          "text": "I have never had such a smooth transition converting to a new lab, very impressed with the professionalism",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Partnering with Principle Health Systems has been a game changer",
+          "sentiment": "positive"
+        },
+        {
+          "text": "I have never reached out to them for assistance that I wasn't able to connect with someone right away",
+          "sentiment": "positive"
+        },
+        {
+          "text": "They are true Partners in our healthcare facilities",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Principle Health Systems maintains an exceptional reputation with uniformly positive reviews praising their professionalism, responsive communication, and true partnership approach to healthcare services."
+    }
+  }
+]

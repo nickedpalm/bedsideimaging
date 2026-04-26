@@ -1,0 +1,33 @@
+[
+  {
+    "slug": "arizona-mobile-imaging-llc-mesa",
+    "name": "Arizona Mobile Imaging LLC",
+    "city": "Mesa",
+    "state": "AZ",
+    "address": "",
+    "lat": 33.4152,
+    "lng": -111.8315,
+    "phone": "",
+    "website": "",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "X-ray lab providing high-quality diagnostic imaging including traditional and mobile X-rays with a focus on patient-centered care.",
+    "certifications": [],
+    "services": [
+      "traditional X-rays",
+      "mobile X-rays",
+      "digital X-rays"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 15:13:50",
+    "sentiment": null
+  }
+]

@@ -1,0 +1,112 @@
+[
+  {
+    "slug": "emergency-mobile-radiology-new-york",
+    "name": "Emergency Mobile Radiology",
+    "city": "New York",
+    "state": "NY",
+    "address": "",
+    "lat": 40.7128,
+    "lng": -74.006,
+    "phone": "(908) 884-0616",
+    "website": "https://emobileradiology.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provides hospital-grade mobile X-ray services at home with same-day service, immediate reports, available weekdays and weekends.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 15:12:07",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.88,
+      "keywords": [
+        "home safety",
+        "convenience",
+        "patient satisfaction",
+        "mobile imaging",
+        "home-bound"
+      ],
+      "highlights": [
+        {
+          "text": "Your patients will love you for it",
+          "sentiment": "positive"
+        },
+        {
+          "text": "meet your patient's radiographic imaging needs in the safety of home",
+          "sentiment": "positive"
+        },
+        {
+          "text": "You will receive raving reviews and thumbs up",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Promotional review emphasizing safety, convenience, and patient satisfaction benefits of mobile radiography services for homebound patients."
+    }
+  },
+  {
+    "slug": "life-mobile-imaging-new-york",
+    "name": "Life Mobile Imaging",
+    "city": "New York",
+    "state": "NJ",
+    "address": "",
+    "lat": 40.7128,
+    "lng": -74.006,
+    "phone": "3333333333",
+    "website": "https://medical.life",
+    "email": "hello@medical.life",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Hospital-quality digital X-ray services delivered directly to homes or facilities. Provides rapid on-site interpretation and official radiologist review within one hour.",
+    "certifications": [],
+    "services": [
+      "digital X-ray",
+      "on-site interpretation",
+      "radiologist review"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 15:13:01",
+    "sentiment": null
+  },
+  {
+    "slug": "new-york-home-x-ray-new-york",
+    "name": "New York Home X-ray",
+    "city": "New York",
+    "state": "NY",
+    "address": "",
+    "lat": 40.7128,
+    "lng": -74.006,
+    "phone": "1774174055",
+    "website": "https://nyhomexray.com",
+    "email": "info@nyhomexray.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Portable diagnostic imaging services including X-ray and ultrasound for patients with physical or psychological limitations due to advanced age.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 15:12:07",
+    "sentiment": null
+  }
+]

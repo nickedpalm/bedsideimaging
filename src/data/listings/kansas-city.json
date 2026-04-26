@@ -1,0 +1,93 @@
+[
+  {
+    "slug": "ezaccessmd-kansas-city",
+    "name": "EZaccessMD",
+    "city": "Kansas City",
+    "state": "MO",
+    "address": "",
+    "lat": 39.0997,
+    "lng": -94.5786,
+    "phone": "668-0002420",
+    "website": "https://ezaccessmd.com/mobile-urgent-care-services-across-missouri/",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Mobile urgent care providing diagnostic testing and imaging services directly to homes or offices throughout Missouri, including Kansas City, St. Louis, and Springfield areas.",
+    "certifications": [],
+    "services": [
+      "mobile diagnostic testing",
+      "imaging"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 15:13:38",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.98,
+      "keywords": [
+        "convenience",
+        "cost-saving",
+        "quick response",
+        "professional",
+        "mobile healthcare",
+        "friendly service"
+      ],
+      "highlights": [
+        {
+          "text": "I love this service! I have been able to avoid the huge inconvenience of urgent care waits.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Within the hour, a technologist was in their home administering an x-ray.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "I continued to teach orientation and missed ZERO time! AND it was all FREE!",
+          "sentiment": "positive"
+        },
+        {
+          "text": "My primary MD doesn't even do that.",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "EZaccessMD receives overwhelmingly positive reviews for convenient, affordable mobile diagnostics and telehealth that reduce workplace disruption and healthcare costs."
+    }
+  },
+  {
+    "slug": "missouri-mobile-radiology-kansas-city",
+    "name": "Missouri Mobile Radiology",
+    "city": "Kansas City",
+    "state": "MO",
+    "address": "",
+    "lat": 39.0997,
+    "lng": -94.5786,
+    "phone": "1085899513",
+    "website": "https://missourimobileradiology.com",
+    "email": "eben@eyebytes.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Leading provider of in-home and on-location X-ray services across Missouri, offering portable X-ray, EKG, and Echocardiogram/Ultrasound with 24hr customer service.",
+    "certifications": [],
+    "services": [
+      "portable X-ray",
+      "EKG",
+      "Echocardiogram/Ultrasound"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 15:13:38",
+    "sentiment": null
+  }
+]

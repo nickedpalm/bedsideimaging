@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "palm-diagnostics-washington-dc",
+    "name": "Palm Diagnostics",
+    "city": "Washington",
+    "state": "DC",
+    "address": "",
+    "lat": 38.9072,
+    "lng": -77.0369,
+    "phone": "1410788725",
+    "website": "https://palmdiagnostics.com",
+    "email": "dilo@palmdiagnostics.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "24/7 mobile x-ray and ultrasound services to patients' homes, assisted living, nursing homes, hospice, correctional institutions, and more throughout Maryland and Washington, DC, with results in under 2 hours.",
+    "certifications": [],
+    "services": [
+      "mobile x-ray",
+      "ultrasound"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 15:15:20",
+    "sentiment": null
+  }
+]

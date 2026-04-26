@@ -1,0 +1,50 @@
+[
+  {
+    "question": "How much does mobile X-ray service cost for a skilled nursing facility?",
+    "answer": "Most mobile X-ray exams for Medicare-eligible residents are billed directly under Medicare Part B, meaning no out-of-pocket cost to the facility or resident for covered procedures. For non-covered residents or services, vendors typically quote per-exam rates. Always confirm in writing that travel, setup, and emergency call fees are included before signing."
+  },
+  {
+    "question": "Are there hidden fees for travel, setup, or after-hours mobile imaging calls?",
+    "answer": "Reputable vendors include travel and setup in their standard pricing, but after-hours and weekend calls sometimes carry surcharges. Get a written fee schedule that explicitly covers distance thresholds, weekend rates, and stat exam pricing. Surprise fees are one of the most common complaints facilities report after switching providers."
+  },
+  {
+    "question": "Does the mobile imaging company handle insurance verification and billing?",
+    "answer": "Most established vendors pre-verify Medicare Part B coverage before each exam and handle claim submission directly, which reduces denials and administrative work for facility staff. Confirm whether the vendor covers Medicaid and private payers as well, since coverage varies significantly by state and plan."
+  },
+  {
+    "question": "What types of mobile imaging services do SNFs and home health agencies typically need?",
+    "answer": "X-ray is the baseline, but many vendors also offer portable ultrasound, DEXA bone density scans, echocardiograms, and PICC line placement. Consolidating services under one vendor reduces resident transport, lowers fall risk, and simplifies scheduling. Verify that the vendor can cover your full census before committing."
+  },
+  {
+    "question": "How quickly can a mobile X-ray vendor schedule an exam and deliver results?",
+    "answer": "Leading vendors offer same-day or next-day scheduling for routine exams, with preliminary reads available within hours and finalized reports typically within 24 hours. Ultrasound turnaround is often slower. Slow result delivery is a common weak point \u2014 ask vendors for their median turnaround time, not just their best-case."
+  },
+  {
+    "question": "Are mobile X-ray technicians certified, and will I get the same tech each visit?",
+    "answer": "Technicians should hold ARRT certification and state licensure where required. Many vendors assign technicians to fixed regional routes, which improves consistency, workflow familiarity, and arrival predictability. If consistent staffing matters to your care team, ask explicitly \u2014 not all vendors guarantee it."
+  },
+  {
+    "question": "Is mobile X-ray equipment FDA-cleared and maintained to OEM standards?",
+    "answer": "FDA clearance is a baseline requirement for any diagnostic imaging device sold or used in the US. Higher-quality vendors also maintain OEM service contracts with documented calibration and inspection records. Substandard maintenance degrades image quality and can create liability if a missed finding is later tied to equipment performance."
+  },
+  {
+    "question": "How does a mobile imaging vendor integrate with our EHR system?",
+    "answer": "Most modern vendors transmit results via HL7 or DICOM interfaces compatible with major long-term care EHRs such as PointClickCare and MatrixCare. Some smaller vendors still deliver PDFs by fax or email, which requires manual entry. Confirm the integration method before contracting \u2014 EHR compatibility issues are difficult to resolve after go-live."
+  },
+  {
+    "question": "How does a mobile imaging provider ensure HIPAA compliance?",
+    "answer": "Vendors should provide a signed Business Associate Agreement (BAA), transmit images over encrypted channels, and have documented cybersecurity policies. Ask specifically about mobile device management practices, since technicians carry portable equipment with patient data. Facilities remain jointly liable for PHI breaches involving their vendors."
+  },
+  {
+    "question": "What are mobile X-ray service hours, and is coverage available on weekends or for urgent needs?",
+    "answer": "Most vendors offer weekday coverage with at least some weekend availability, but true 24/7 on-demand service is less common and typically costs more. Clarify exactly what 'urgent' means in the contract \u2014 some vendors define it as same-day, others as within four hours. Gaps in coverage can force costly hospital transports."
+  },
+  {
+    "question": "Can a mobile imaging vendor provide references or outcome data from similar facilities?",
+    "answer": "Ask for references from facilities with a similar payer mix and census size. Metrics worth requesting include average turnaround time, exam cancellation rate, and claim denial rate. Vendors with strong track records will share this readily; vague or anecdotal references are a flag worth probing."
+  },
+  {
+    "question": "What should I look for in a mobile X-ray service contract before signing?",
+    "answer": "Key terms to review: notice period for termination, exclusivity clauses that could limit your vendor options, regional coverage boundaries, and how service gaps are handled. Month-to-month or short initial terms give leverage to switch if performance doesn't meet expectations. Multi-year contracts with no exit provisions are the most common regret facilities report."
+  }
+]

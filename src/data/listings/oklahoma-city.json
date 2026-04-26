@@ -1,0 +1,151 @@
+[
+  {
+    "slug": "portable-health-solutions-oklahoma-city",
+    "name": "Portable Health Solutions",
+    "city": "Oklahoma City",
+    "state": "OK",
+    "address": "",
+    "lat": 35.4676,
+    "lng": -97.5164,
+    "phone": "800-771-9729",
+    "website": "https://phsmobilexray.net",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Oklahoma's fastest statewide mobile x-ray, ECHO, ultrasound, and EKG provider serving IRF, SNF, LTC, home health, ALs, hospitals, and hospices.",
+    "certifications": [],
+    "services": [
+      "mobile x-ray",
+      "ultrasound",
+      "ECHO",
+      "EKG"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 15:15:07",
+    "sentiment": null
+  },
+  {
+    "slug": "principle-health-systems-oklahoma-city",
+    "name": "Principle Health Systems",
+    "city": "Oklahoma City",
+    "state": "OK",
+    "address": "",
+    "lat": 35.4676,
+    "lng": -97.5164,
+    "phone": "832-932-5968",
+    "website": "https://principlehs.com",
+    "email": "info@principlehs.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Mobile diagnostic X-ray and imaging provider offering 24/7 onsite and mobile radiology services including X-rays, ultrasounds, and EKGs to healthcare facilities and homebound patients in Oklahoma City metro.",
+    "certifications": [],
+    "services": [
+      "mobile x-ray",
+      "ultrasound",
+      "EKG",
+      "portable radiology"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 15:15:07",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.98,
+      "keywords": [
+        "professional",
+        "customer service",
+        "communication",
+        "responsive",
+        "staff quality",
+        "partnership"
+      ],
+      "highlights": [
+        {
+          "text": "smooth transition converting to a new lab, very impressed with the professionalism",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Partnering with Principle Health Systems has been a game changer",
+          "sentiment": "positive"
+        },
+        {
+          "text": "never reached out... that I wasn't able to connect with someone right away",
+          "sentiment": "positive"
+        },
+        {
+          "text": "top-notch lab that goes above and beyond our needs at our clinics",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Principle Health Systems has exceptionally strong reputation across all reviews, with customers consistently praising professional staff, responsive communication, excellent customer service, and reliable partnership in healthcare settings."
+    }
+  },
+  {
+    "slug": "sooner-mobile-x-ray-oklahoma-city",
+    "name": "Sooner Mobile X-Ray",
+    "city": "Oklahoma City",
+    "state": "OK",
+    "address": "",
+    "lat": 35.4676,
+    "lng": -97.5164,
+    "phone": "1700068724",
+    "website": "https://www.soonermobilexray.net",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provides mobile x-ray and ultrasound services using all-digital equipment and technology through experienced staff.",
+    "certifications": [],
+    "services": [
+      "mobile x-ray",
+      "ultrasound"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 15:15:07",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.95,
+      "keywords": [
+        "professional",
+        "quick",
+        "faster",
+        "easier",
+        "above and beyond"
+      ],
+      "highlights": [
+        {
+          "text": "SMX has made the process of getting x-rays done so much easier and faster.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "SMX goes above and beyond for every facility. They are quick and professional.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Their techs make our days easier.",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "Sooner Mobile X-Ray receives consistently positive reviews for professional service, quick turnaround, and exceeding client expectations."
+    }
+  }
+]

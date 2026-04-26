@@ -1,0 +1,44 @@
+[
+  {
+    "slug": "mobile-imaging-compliance-checklist",
+    "title": "Mobile Imaging Compliance Checklist",
+    "subtitle": "Ensure CMS compliance and avoid imaging-related survey deficiencies",
+    "description": "This checklist helps skilled nursing facilities and home health agencies stay compliant with CMS mobile imaging requirements, reduce survey deficiencies, and ensure all imaging staff are properly ARRT-credentialed.",
+    "bullets": [
+      "Identify common mobile imaging deficiencies flagged by CMS",
+      "Verify all portable X-ray technicians hold ARRT credentials",
+      "Document radiation safety protocols before your facility survey",
+      "Close compliance gaps that affect your survey outcome"
+    ],
+    "pdfUrl": "/guides/pdf/mobile-imaging-compliance-checklist.pdf",
+    "category": "How-To"
+  },
+  {
+    "slug": "mobile-xray-rate-guide-2026",
+    "title": "Mobile Xray Rate Guide 2026",
+    "subtitle": "Budget mobile X-ray services: find ARRT rates in your state",
+    "description": "Compare state-by-state mobile X-ray rates from ARRT-certified providers. Budget accurately, eliminate patient transport risk, and plan capital-free imaging services for skilled nursing and home health agencies.",
+    "bullets": [
+      "See what ARRT-certified mobile imaging costs in your state",
+      "Compare expense: mobile imaging vs. patient transport liability",
+      "Budget for zero capital outlay: staffing costs only",
+      "Understand Medicare/Medicaid reimbursement to optimize margins"
+    ],
+    "pdfUrl": "/guides/pdf/mobile-xray-rate-guide-2026.pdf",
+    "category": "Pricing"
+  },
+  {
+    "slug": "mobile-xray-tech-vetting-guide",
+    "title": "Mobile Xray Tech Vetting Guide",
+    "subtitle": "Verify credentials and infection control before hiring mobile techs",
+    "description": "Hiring the right mobile X-ray technician protects patient safety and reduces compliance risk. This guide walks skilled nursing facilities and home health agencies through vetting ARRT-certified professionals, checking infection control protocols, and evaluating experience.",
+    "bullets": [
+      "Request ARRT registry verification and renewal dates",
+      "Check infection control training and equipment sterilization",
+      "Evaluate response time promises and coverage area",
+      "Verify workers comp and malpractice insurance limits"
+    ],
+    "pdfUrl": "/guides/pdf/mobile-xray-tech-vetting-guide.pdf",
+    "category": "Vetting"
+  }
+]

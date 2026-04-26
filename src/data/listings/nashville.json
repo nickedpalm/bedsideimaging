@@ -1,0 +1,71 @@
+[
+  {
+    "slug": "mobile-images-nashville",
+    "name": "Mobile Images",
+    "city": "Nashville",
+    "state": "TN",
+    "address": "",
+    "lat": 36.1627,
+    "lng": -86.7816,
+    "phone": "1776912810",
+    "website": "https://mobilexray.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provides same-day mobile X-rays, ultrasounds, and EKGs to nursing homes, home healthcare patients, and rehabilitation facilities in Chattanooga, Knoxville, and Greater Metro Nashville areas.",
+    "certifications": [],
+    "services": [
+      "Portable X-rays",
+      "Ultrasounds",
+      "EKGs"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 15:13:25",
+    "sentiment": null
+  },
+  {
+    "slug": "premier-radiology-mobile-diagnostics-nashville",
+    "name": "Premier Radiology Mobile Diagnostics",
+    "city": "Nashville",
+    "state": "TN",
+    "address": "",
+    "lat": 36.1627,
+    "lng": -86.7816,
+    "phone": "615.986.6040",
+    "website": "https://premiermobilediagnostics.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Largest outpatient diagnostic imaging network in Tennessee offering mobile X-ray, general and vascular ultrasound, bone density screenings, and EKGs for assisted living, nursing homes, physician offices, and rehab centers across Middle Tennessee.",
+    "certifications": [],
+    "services": [
+      "Mobile X-ray",
+      "Ultrasound",
+      "Bone density",
+      "EKG"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 15:13:25",
+    "sentiment": {
+      "label": "neutral",
+      "score": 0.5,
+      "keywords": [],
+      "highlights": [],
+      "summary": "No actual reviews provided \u2014 only a placeholder template. Requires real customer testimonials for sentiment analysis."
+    }
+  }
+]

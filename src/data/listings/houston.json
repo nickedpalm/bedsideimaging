@@ -1,0 +1,86 @@
+[
+  {
+    "slug": "national-mobile-x-ray-houston",
+    "name": "National Mobile X-Ray",
+    "city": "Houston",
+    "state": "TX",
+    "address": "",
+    "lat": 29.7604,
+    "lng": -95.3698,
+    "phone": "",
+    "website": "https://nationalmobilexray.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provides mobile diagnostic imaging services including X-rays, ultrasounds, and EKGs to nursing homes, assisted living communities, hospice centers, and patient homes across the U.S., including Texas through partner network and regional teams. Features fast results and EMR access.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 15:12:14",
+    "sentiment": null
+  },
+  {
+    "slug": "x-ray-mobile-texas-houston",
+    "name": "X-Ray Mobile Texas",
+    "city": "Houston",
+    "state": "TX",
+    "address": "",
+    "lat": 29.7604,
+    "lng": -95.3698,
+    "phone": "(979) 258-6610",
+    "website": "https://houstonmobilexray.com",
+    "email": "info@houstonmobilexray.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provides same-day mobile X-rays, ultrasounds, EKG, and lab testing to homes, facilities, and businesses in Greater Houston area including Harris, Fort Bend, Brazoria, Montgomery, and Galveston counties. ACR and AIUM accredited, Medicare/Medicaid certified, serves VA and Texas Children's Hospital.",
+    "certifications": [],
+    "services": [],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 15:12:14",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.95,
+      "keywords": [
+        "responsive",
+        "accommodating",
+        "professional",
+        "efficient",
+        "knowledgeable",
+        "fast"
+      ],
+      "highlights": [
+        {
+          "text": "90 seconds from start to finish",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Highly recommended",
+          "sentiment": "positive"
+        },
+        {
+          "text": "consistently quick to respond and incredibly accommodating",
+          "sentiment": "positive"
+        },
+        {
+          "text": "Polite, professional, knowledgeable",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "X-Ray Mobile Texas is consistently praised for exceptional speed, professional service, responsiveness, and customer accommodation."
+    }
+  }
+]

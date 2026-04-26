@@ -1,0 +1,63 @@
+[
+  {
+    "slug": "bones-on-wheels-llc-baltimore",
+    "name": "Bones on Wheels LLC",
+    "city": "Baltimore",
+    "state": "MD",
+    "address": "",
+    "lat": 39.2904,
+    "lng": -76.6122,
+    "phone": "376138-1024",
+    "website": "https://bonesonwheels.com",
+    "email": "bonesonwheels1@gmail.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provides professional mobile X-ray services to homebound patients, skilled nursing facilities, and healthcare providers across Maryland and Washington, DC.",
+    "certifications": [],
+    "services": [
+      "mobile X-ray",
+      "diagnostic imaging"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 15:13:33",
+    "sentiment": null
+  },
+  {
+    "slug": "palm-diagnostics-baltimore",
+    "name": "Palm Diagnostics",
+    "city": "Baltimore",
+    "state": "MD",
+    "address": "",
+    "lat": 39.2904,
+    "lng": -76.6122,
+    "phone": "1410788725",
+    "website": "https://palmdiagnostics.com",
+    "email": "dilo@palmdiagnostics.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provides high-quality mobile X-ray and ultrasound services throughout Maryland and Washington, DC, including homes, nursing facilities, hospice, correctional institutions, and sports franchises. Offers 24/7 service with results in under 2 hours.",
+    "certifications": [],
+    "services": [
+      "mobile X-ray",
+      "ultrasound",
+      "24/7 diagnostic imaging"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 15:13:33",
+    "sentiment": null
+  }
+]

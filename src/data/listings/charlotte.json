@@ -1,0 +1,159 @@
+[
+  {
+    "slug": "ezaccessmd-charlotte",
+    "name": "EZaccessMD",
+    "city": "Charlotte",
+    "state": "NC",
+    "address": "",
+    "lat": 35.2271,
+    "lng": -80.8431,
+    "phone": "668-0002420",
+    "website": "https://ezaccessmd.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Offers mobile urgent care diagnostic testing and imaging services directly to homes, offices, and workplaces throughout North Carolina, including Charlotte, Durham, and Asheville areas.",
+    "certifications": [],
+    "services": [
+      "Mobile urgent care diagnostic testing",
+      "Imaging services",
+      "Telehealth"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 15:13:15",
+    "sentiment": {
+      "label": "positive",
+      "score": 0.96,
+      "keywords": [
+        "convenient",
+        "professional",
+        "quick response",
+        "free/affordable",
+        "friendly service",
+        "employee benefit"
+      ],
+      "highlights": [
+        {
+          "text": "Within the hour, a technologist was in their home administering an x-ray.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "I continued to teach orientation and missed ZERO time! AND it was all FREE!",
+          "sentiment": "positive"
+        },
+        {
+          "text": "The Doctor that called me was beyond nice and got a follow up call checking in on my behalf.",
+          "sentiment": "positive"
+        },
+        {
+          "text": "I love this service! I have been able to avoid the huge inconvenience of waiting hours in a waiting room feeling sick.",
+          "sentiment": "positive"
+        }
+      ],
+      "summary": "EZaccessMD receives exceptionally positive reviews for providing convenient, affordable in-home medical services with rapid response times and professional, caring staff that minimizes employee downtime."
+    }
+  },
+  {
+    "slug": "national-mobile-x-ray-charlotte",
+    "name": "National Mobile X-Ray",
+    "city": "Charlotte",
+    "state": "NC",
+    "address": "",
+    "lat": 35.2271,
+    "lng": -80.8431,
+    "phone": "",
+    "website": "https://nationalmobilexray.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Delivers portable digital X-rays, ultrasounds, and EKGs to nursing homes, assisted living communities, and patient homes across the U.S., including North Carolina via partner network.",
+    "certifications": [],
+    "services": [
+      "Portable digital X-rays",
+      "Ultrasounds",
+      "EKGs"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 15:13:15",
+    "sentiment": null
+  },
+  {
+    "slug": "qmx-mobile-health-charlotte",
+    "name": "QMX Mobile Health",
+    "city": "Charlotte",
+    "state": "NC",
+    "address": "",
+    "lat": 35.2271,
+    "lng": -80.8431,
+    "phone": "(336) 245-0647",
+    "website": "https://www.qmxmobilehealth.com",
+    "email": "info@qmxmobilehealth.com",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "Provides on-site digital mobile X-rays, ultrasounds, EKGs, bone density scans, echocardiograms, Holter monitors, pacemaker checks, home sleep studies, mobile endoscopy, and PICC line insertions across North Carolina 24/7.",
+    "certifications": [],
+    "services": [
+      "Digital Mobile X-Rays",
+      "Ultrasounds",
+      "EKGs",
+      "Bone Density Scan Clinics"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 15:13:15",
+    "sentiment": null
+  },
+  {
+    "slug": "tridentcare-charlotte",
+    "name": "TridentCare",
+    "city": "Charlotte",
+    "state": "NC",
+    "address": "",
+    "lat": 35.2271,
+    "lng": -80.8431,
+    "phone": "",
+    "website": "https://tridentcare.com",
+    "email": "",
+    "contact_form_url": "",
+    "contact_method": "",
+    "rating": 0,
+    "review_count": 0,
+    "description": "National provider of portable digital X-ray, ultrasound, EKG, laboratory, and PICC insertion services wherever patients reside, including in North Carolina.",
+    "certifications": [],
+    "services": [
+      "Digital X-Ray",
+      "Ultrasound",
+      "EKG",
+      "Laboratory",
+      "PICC insertion"
+    ],
+    "years_experience": null,
+    "coverage_area": "",
+    "equipment": [],
+    "claimed": false,
+    "featured": false,
+    "source": "perplexity",
+    "scraped_at": "2026-04-26 15:13:15",
+    "sentiment": null
+  }
+]
